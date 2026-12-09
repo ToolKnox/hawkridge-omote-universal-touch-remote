@@ -1,0 +1,2513 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/OMOTE-Community/OMOTE-Hardware",
+ "commit": "236b61ec0413c568facb152247bff8cb07729474",
+ "tree": "2110ab1afd93c96ea070386fa1d47a5020aa589b",
+ "commit_date": "2025-04-06T12:08:22Z",
+ "repos": [
+  {
+   "repo": "https://github.com/OMOTE-Community/OMOTE-Hardware",
+   "commit": "236b61ec0413c568facb152247bff8cb07729474",
+   "tree": "2110ab1afd93c96ea070386fa1d47a5020aa589b",
+   "commit_date": "2025-04-06T12:08:22Z",
+   "subdir": ".",
+   "excluded_reason": "animated demo GIFs (README media, 25 MB), Fusion 360 archives (.f3z; the STEP export OMOTE v25.step and the dock STEP files are mirrored) and the deprecated PCB revisions 3 and 4 (this build is revision 5). All remain at the pinned upstream commit"
+  },
+  {
+   "repo": "https://github.com/OMOTE-Community/OMOTE-Firmware",
+   "commit": "b99a41a649f5baefe8e8a206f466c8dcdabdc51e",
+   "tree": "3c34968987eccd01445426e92bb7bd0ee4199337",
+   "commit_date": "2026-10-10T18:45:52Z",
+   "subdir": "companion-repos/OMOTE-Firmware",
+   "excluded_reason": "CI workflow files (.github/) and demo GIFs. All remain at the pinned upstream commit"
+  }
+ ],
+ "files": [
+  {
+   "path": "CAD/Button Grid.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1964084,
+   "git_blob_sha": "32f482d7ae3115b4b5e22ea83c5294df0feea9bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea39d6841103966a4c2039491eeeddca4dce6e17d352681e5a10205727ea4f4a"
+  },
+  {
+   "path": "CAD/Case.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 2196984,
+   "git_blob_sha": "3946d9c01c1951d3f1d97b1939f6e295c02088ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1f876207319a228c97423250b9e0183e181eab31e8bfc3e27aaede040f56a2be"
+  },
+  {
+   "path": "CAD/Color Button.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 366384,
+   "git_blob_sha": "93673209e307149096ccaff7fdf5fd00365c9435",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2b153ab638d91221690bf5e6b52133ec30327bd181581205743ef009c2dcb9a9"
+  },
+  {
+   "path": "CAD/Community Parts/Case-Bulky-Bottom.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1790784,
+   "git_blob_sha": "ef07d42de849a7a8496ac9901d55c6f161e49748",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a85defc17916bc5b10c3af9bbc686d7dd283b98ee9de88e50b14a6e333462c4"
+  },
+  {
+   "path": "CAD/Community Parts/README.md",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 721,
+   "git_blob_sha": "5a01c18d1c2ec50e7eb53d5d19c7f353eb4a150e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f1c7780341121a968784c3b6a7d62352a7a403383335e8642ad16cd8ecb3884c"
+  },
+  {
+   "path": "CAD/Community Parts/small-buttons/Button Grid_TPU.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1964084,
+   "git_blob_sha": "600a238ee4a50a6bdedfe7cc8f775e4cc944d94a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e1009990eb29f2e8a2ef15a5d1def01a82cce343f736def4a523a50707d92b1"
+  },
+  {
+   "path": "CAD/Community Parts/small-buttons/Color Button_TPU.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 366384,
+   "git_blob_sha": "2fa6383f26c07e8cdfc6bd3a2c0e813e499880fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8bbed033ad382c4725fef762cfa49fcc176da0ccb563afacd64bbff54a68e983"
+  },
+  {
+   "path": "CAD/Community Parts/small-buttons/Off Button_TPU.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 323984,
+   "git_blob_sha": "b0110ce21e42704ecdaf912e607aa4a728eac76a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5a609148eef8a2892f6f7a639a70a34769c26c6695b3d5bd696a7f0cf52dea67"
+  },
+  {
+   "path": "CAD/Community Parts/small-buttons/README.md",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 153,
+   "git_blob_sha": "229f391549ab5cf4ac4c8f4829f4cd0ee675ff53",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "314b14c2c5f7729781ef49f2832d11d683d332cd645d097744adfe74a19dfe66"
+  },
+  {
+   "path": "CAD/Cover Plate.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1234084,
+   "git_blob_sha": "56e8272b432bbd0122e9bbce3235964084b7e9e3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "77017edbd2c6ed50e84343b42c0470cad72459127ff7d128c430be4ff0ea197b"
+  },
+  {
+   "path": "CAD/Dock/Omote Dock USB-C.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1559078,
+   "git_blob_sha": "7a5b6b11e9454583b79e678eb1c510340fe74f48",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e89fb64a082bd5c83bb1288077dc619698b2c424ac142b30d6728863f6f6953b"
+  },
+  {
+   "path": "CAD/Dock/Omote Dock USB-C.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 4815984,
+   "git_blob_sha": "ae3a38743f57de436c2dfca2fe77cb73ccbccb46",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "15974d7975526a472c49adca42f2e745162bd4224c51cbc637b8ec84b509f0eb"
+  },
+  {
+   "path": "CAD/Dock/Omote Dock with no opening.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1537266,
+   "git_blob_sha": "9105ba3c6c38abd498da8eca43ec75c93c33fa87",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ad5988d22d4369728f59a9d198ee0a1a05d2a71af624a92567c7dde4dd4a6fe"
+  },
+  {
+   "path": "CAD/OMOTE v25.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 12185771,
+   "git_blob_sha": "9cf9501f9ab2762255f6887a3e025c24a7b066f4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "72232c94c07b7efea90a2acb938bc0f1a3a4ddbca497751789631a857f28a37d"
+  },
+  {
+   "path": "CAD/Off Button.stl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 323984,
+   "git_blob_sha": "644af5779c71caa746444a743ab9e0e33270615f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "41d973083251b577d572a2790cfb656d3230c743cdc069688d9c568f656038eb"
+  },
+  {
+   "path": "LICENSE",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 35149,
+   "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+   "path": "PCB/BOM.csv",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 2134,
+   "git_blob_sha": "f7ffc970fbcc3fca735b8e0dbbe3f9b69cec516a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6eb5d6ffb6f686bba897188d0ca3bc0d05346cbfabdef9417c0b07ae018bd84c"
+  },
+  {
+   "path": "PCB/OMOTE Rev5.pdf",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 742671,
+   "git_blob_sha": "4dea1a5d98db963436c8091f4b056cca9d839260",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e2e57c295b221f6681c0f289376a85b1e75711187a8b6eaf82a557d7670b0506"
+  },
+  {
+   "path": "PCB/Omote.kicad_pcb",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 2228151,
+   "git_blob_sha": "4db527d53b28870fd2f2846f1f9bc1219d2bcac1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b6f8cf4723eed15ca8ac0daf8760e5d0d032b66db2a6f31ab2e8391666e7e9b7"
+  },
+  {
+   "path": "PCB/Omote.kicad_prl",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1283,
+   "git_blob_sha": "cfee6d62112dee40eea36405059290e1e03f8338",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "673a5a8a4ff8f5e2b9607864e851f6f7235afcd94884ccb57d94ab7e6d954765"
+  },
+  {
+   "path": "PCB/Omote.kicad_pro",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 15681,
+   "git_blob_sha": "30803e22b9fed28c54319a40839a44b380c4fef2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1d500ced9e7d73787c9d894e9bf64736ac6661ae86fab4d7257e56d835a377cd"
+  },
+  {
+   "path": "PCB/Omote.kicad_sch",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 721944,
+   "git_blob_sha": "b265a8080e6662c1ec11eea50a8c5c8c907d8ea0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2f84e3a37a9fd2f58e198a345922da03a90d086d4fb1166ce55ae6ab0254236c"
+  },
+  {
+   "path": "PCB/fp-lib-table",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 179,
+   "git_blob_sha": "852379a94f21480ff5d923685033ac2dba46d31e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7fc49a8c62e5aac293d91f1dc130e41f7bf72fe121a26e3548a0f37c8d14b73d"
+  },
+  {
+   "path": "PCB/production/BOM with D2.xlsx",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 10766,
+   "git_blob_sha": "531b475ac89999d6b4bdc64a1fe29aae65bb5822",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1d5cd0115a6c14eb55c9cdd6d65c4ed60189ee182cdf0e1dc72f3e1b5cb243bf"
+  },
+  {
+   "path": "PCB/production/BOM.xlsx",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 10696,
+   "git_blob_sha": "7a342f3bbd4af39118370e717f4d54b078429b29",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "694f803cf9ba89f2b5848e9368e01e1bd258df8dd59ea523bb49235d07b13f96"
+  },
+  {
+   "path": "PCB/production/CPL.csv",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 3981,
+   "git_blob_sha": "e11dc9462f5f98f6da76a7940d629370eda22538",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aa48787570fb62c7a6956a2b3bf9dc0e27f91aaa73ff34ba2e9b96d445b340c6"
+  },
+  {
+   "path": "PCB/production/designators.csv",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1192,
+   "git_blob_sha": "cf71244f2f4a93f2c0efb4af2a35bca00e63c2bb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "594c31e2364d12654f32c6b906c100daa9671e3f39257390a6e813da86eccaf8"
+  },
+  {
+   "path": "PCB/production/gerber.zip",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 334902,
+   "git_blob_sha": "3c9f284b9c982b9bb3c3b08d5b3afd390d1f4bba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "022e66c6471fe22691a09234e93c75fd492f0b50713f158844f8d527ad53bbd3"
+  },
+  {
+   "path": "PCB/production/netlist.ipc",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 70125,
+   "git_blob_sha": "a21101c26399e65daf0c0d9d97abf04dbfcb6b17",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5505722167710ee82e2dc293fc8527f8fa221f6d7af460dd6a9fe7a047cd5a52"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/280QV10 v5.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 71365,
+   "git_blob_sha": "d0d852570b43275d77ebd92b4d52544b8a29b4db",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "707367f6e483bc833b5b698f56405e9f4c4d3d667c3f7b3204ce5922eec5095b"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/541325062_colored.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 2086979,
+   "git_blob_sha": "92cdfdc598dc9e1e50149051aa75a79f76f7bb28",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea0a5a91cd6d312d1fd83ae6b4c553f1547a07afd9e620a6395020da065a81a9"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/82672Heimdall.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 142332,
+   "git_blob_sha": "32665dc588a09e39042c3d3581b31ce7336efee7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "db2d9e22be060bebaea8cbd8041aea10318bc1ac79e1f0246cc6a82a9d58b8b2"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/B2B-PH-SM4-TB.STEP",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 434341,
+   "git_blob_sha": "2ae7790c69a7ba8d1e2926657bc3b8e77197f72e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "36eb1d3ed171702b47177068762e123ec31cebcfdc5d250a8aa4a7322ecfa5ad"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/LIS3DHTR.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 389175,
+   "git_blob_sha": "bfea8397d01007405c1ed02dd3f160710c045da8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50ede7139c312892f1b9856cd81f94fcb6c5dd8dff1b2e251a26aca0c0ed5cea"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/Side Mount LED v1.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 18702,
+   "git_blob_sha": "d3ecf717d1aafcef000bcc1456c2aa13ad6780e9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "47b51ad110656cc0274f3d70d3af7fe1867b0ad7a330e3bf4cdeb2695d3ff901"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/TF-01A.STEP",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 1943979,
+   "git_blob_sha": "cd9e0910ee53fef6588906605375410656383f35",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "74c8583a2cafbe7c9dbd8c1a4bfaf32a43cf563c09ba02ee547be4d38a6acf90"
+  },
+  {
+   "path": "PCB/project_libraries/3D-models/Walsin RFANT5220110A2T v1.step",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 18299,
+   "git_blob_sha": "a56a629ddb425338686341e799ddc032a0fe1698",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "37d03f21cbddb6235c930ae93984c8ffea4aabeab3874c4cc0ca73e2bdb478eb"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/Heimdall vertical.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 4188,
+   "git_blob_sha": "ba4e877eca3ae80dc41d279a1fa3b810f71fabdc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c1d951e77f096eea8918525125ff3ec49fdd5f7b631a23580b78f90dc0d6ec9c"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 6615,
+   "git_blob_sha": "42b96ca3a8c30bafe5936ed0f1980b5502044168",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "48f13e933f7f95c4cb8baf2b01d9a14b09872ee7d86650b7ec76f141dc2b3030"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/LED_5mm_Side_Mount.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 6466,
+   "git_blob_sha": "d99363d606740197a779a266dac0f6392f3c6a69",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "58259dcc8a6e2c84da729a4b93be0ee7da3ee1c31ccdd39f7a96e647eaf4a9f9"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/MicroSD Slot TF-01A.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 7815,
+   "git_blob_sha": "4114c74dd9e6cf632c36bed9d6963d035a349853",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "500de6470dc76a63df52cf44c4b09bd66415e68fee45ec02ba36ec794487bb1b"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm_ThermalVias_MR.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 21645,
+   "git_blob_sha": "d5d6369a9f1aa8f3d808ce8cdd27a9c59a9a2a70",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aefb2f370420efd44dda20a8bfdcdec8a9905dd9c845bc8ef8dcd7e7a9b5f59c"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/RFANT5220110A2T.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 3850,
+   "git_blob_sha": "a5219ed79a2618e85fcb1655a25afd24b638bc2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "20ca3547ba58841efd895b20f222ed5fcd6684af1c01518daa25a2156c0867f7"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/TFT_2.83IN_240X320_50PIN.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 33548,
+   "git_blob_sha": "981904ed25aa515c6f5dc6bee457d9f9097623b8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d16177591b1f56ef6e99fef6c432ceb3639cd65028fa478335afaf6213e21cfe"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/USB_C_Receptacle_HRO_TYPE-C-31-M-12.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 5620,
+   "git_blob_sha": "a02b3e947b63a7e3ae4d4170474b7d732d3f9722",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5f28b04a47ccbefaad445529b8dddb7da3ee4617100b9a82aa460bd476fed83b"
+  },
+  {
+   "path": "PCB/project_libraries/footprints/omoteLib.pretty/XDCR_LIS3DHTR.kicad_mod",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 7167,
+   "git_blob_sha": "f07f0fda189dfdf50b278ae96002849e26016216",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ee585aa877be719d60f09c08cc8892c97963261641e8bee61d9d73fd9f9dbd27"
+  },
+  {
+   "path": "PCB/project_libraries/symbols/omoteLib.kicad_sym",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 56760,
+   "git_blob_sha": "9d07073982ece0fc04e1f733637834307ac3d73e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "db051ec3e9f2d023b604015567e93baf7d4a1cfca583af712a21444c100494de"
+  },
+  {
+   "path": "PCB/sym-lib-table",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 177,
+   "git_blob_sha": "d246a5ed247da8ec686c2a8b91fb18007ebd28bb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1b3b4d6a6fd8dc8c89876b3318ea836ae5935e4e04bdf0df6903d8884dcf9673"
+  },
+  {
+   "path": "README.md",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 5015,
+   "git_blob_sha": "8aebd8d0af86d6af1578d02deaf119546f265d25",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c72bd1e6d1761158f3b28ae7371985e6d40de596b19ed75a0a24555fd66a3896"
+  },
+  {
+   "path": "images/OMOTE_assembled.jpg",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 306003,
+   "git_blob_sha": "b32884cad51bf510a0688b946ae0f052d17b4b09",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b47850322ddf5463a0f4633bf122a4005903f8d93c2eeaa3520a252c092464df"
+  },
+  {
+   "path": "images/OMOTE_parts.jpg",
+   "repo": "OMOTE-Community/OMOTE-Hardware",
+   "bytes": 476009,
+   "git_blob_sha": "490d0fd20802a23ccb99ef24b383ce7c4ed8c49e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1eb68fc118574e8668e1e294cd80af48a98dba40d71fcbee456824dea0dbc711"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/.gitignore",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 154,
+   "git_blob_sha": "85f1deeeac5c6dc7e965d90e94adfe409fd7ac50",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "021ed93e2634ffe2139cb6d36522e167416d559b5801a073c2e90bfb16442b2f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/.vscode/extensions.json",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 274,
+   "git_blob_sha": "080e70d08b9811fa743afe5094658dba0ed6b7c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e13635c45be00e116fddce6e2c47df9f0e54501d08f886aaf1aa926b4382a8d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/.vscode/settings.json",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1446,
+   "git_blob_sha": "466b91b5fde6bf26be417b206786700a8358fe3f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7d306363584df4c41e9e620a49f8b6c2ea141e1e6da017869a2a60ca0e7f3acb"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/LICENSE",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 35149,
+   "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/README.md",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 3580,
+   "git_blob_sha": "212c888b8987b0c9ef9a3eb3cc0bc551deb69c6f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1d1080799f7d2588fafb7af033287cd463df5c132b7734ed759cf10fcb9da031"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/battery_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2894,
+   "git_blob_sha": "ff026ecfd455a4e055fae16056394fc3438fc021",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f7848052b9a722e742147c440af9e5ca97c8f57198d943376583eb2f0847e1af"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/battery_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 145,
+   "git_blob_sha": "2bfcc4ba1a6051bc6ce7f252dbdfa5060350dbd0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a7eb06245f2915c7d9ee4df26cf9580042b342b0d85ef9d305372e76ca2b62d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/boardtest/main_boardtest.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 34766,
+   "git_blob_sha": "f133d7fdf78898672da937c968ca6e953132d09c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "81b250faf94ef171fa9673dc0ef721d3b33b907d0087f8af056728da382a799f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/displaydriver.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 14283,
+   "git_blob_sha": "763673fe34bdc353990b15e6e4713d7c132fe429",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6006d98baa0d009232b57e81fddc225d207c868ea9d89a17238b00c34d7f00df"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/displaydriver.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5429,
+   "git_blob_sha": "e7e3857feaf1c8195e1546d1828327fe1f731949",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2d239b255b07baed99530f2e047e3b0c12270282ab55863a845543124b084f1f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/displaydriver0_LovyanGFX.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 6040,
+   "git_blob_sha": "22d85440c806ba7943439e7d5c585d4da407de17",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "285de138214a2600dbfa4e9a7fe76bde66342a33750464ff96fa5bbb2766b331"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/displaydriver1_Arduino_GFX_GPIO.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5226,
+   "git_blob_sha": "2024c32deb057d6ed46b82c8f85a388663921996",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "356186848481e3fddb7e5ff45cf7c0c5ad5784961124d9405128ff8a93c5fcbf"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/displaydriver2_Arduino_GFX_LCD.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5342,
+   "git_blob_sha": "42a937407bf5ecba6bdcd12acdfea37dd85abead",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5444aa1f92d569bedb05e91ef1fe1805e94933d5e5cb67ea74c7b8291196149d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/hardware_general_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 418,
+   "git_blob_sha": "063ee42c5d1804d77d1da0e64e4c89821dd5bc2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e69645d80f5c2171230085c984d925e481dbe5aa794c478e62b11c7d5d721b13"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/hardware_general_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 52,
+   "git_blob_sha": "8f7f61920c2460c0198c73614405dc18df87ebf8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d66872df46ae0ffcbc325a61985afba849874791a79e6429c05a368269d07958"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/heapUsage_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 302,
+   "git_blob_sha": "5b826c010e87729268dd57e2b1d69f0664e44965",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ce61e87c21630ca75fa2d59d75748d45513e59e85b9d7ab0f78f1a953292ebd2"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/heapUsage_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 145,
+   "git_blob_sha": "d290c699d8866bda367f68da8cecee2c169f98ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7fb8d317609aecb8e01810602d69adbe799cf1b0d1eab47db0baad51ca0b60f8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/include_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 570,
+   "git_blob_sha": "780e3fa1231746867a04e4c076d33142c0527e10",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b6128a6afd663ccde909fdc9311e7f1a90ab58df004a8c8aa8bcb27c73556973"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/infrared_receiver_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 9118,
+   "git_blob_sha": "2843575afd48555733ed955eb98cf2ac2b589211",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "16ab8d37cf0943160d1ab4c279a26e3ec169c13492469116fc06284a0064c748"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/infrared_receiver_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 465,
+   "git_blob_sha": "5890717b5dc8938431d710f11ddc1b0f855bf71d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "03fca1d5cb4e98c3188cfe41b7504301fd0daa35a930cb6d4d26ffa9472ca1f7"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/infrared_sender_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 7042,
+   "git_blob_sha": "102596d7065651037883ee582fc8520c753f0905",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2e8252d3d7c5d1b423879f76173d75843575b15a18a7da589d44718fa7b6d682"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/infrared_sender_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 202,
+   "git_blob_sha": "ae0003700d2df58d6aa70d4241734b26ebfc2a85",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b68e44d8338f32e9ff4eaaaf203a4e21529b18cb4e46a3f13a5f411348579075"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/keyboard_ble_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 7887,
+   "git_blob_sha": "db3b692ccc4372484d0b1d0452dc4bb620e1bd3a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "93abe2d9dce01a1ef3919edecb2d20c523d1e9e954dbeea46605bd5f57c893ce"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/keyboard_ble_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1269,
+   "git_blob_sha": "a0215b8713d21c7299ef1392480003f63877e1c9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a411ae396e64d210a766662d0b6bf7f6e0254c90839cf3d467a962d4f3b0fc96"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/keypad_keys_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8845,
+   "git_blob_sha": "d948af6ab6f27eaa212c29056eb9ccc99f265900",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ffeabffd2d5386f285257161f2ae0d2324a1a2e2f3db7ed771a9fced5575edd8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/keypad_keys_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 799,
+   "git_blob_sha": "97705ff9d6ca49c0381344ab6a683fc4db1cb69a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3793230c4bd848efdc16082a0e75fbba0593147b1583300bcfccdca3d9c24dd2"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/ESP32-BLE-Keyboard/.piopm",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 173,
+   "git_blob_sha": "83d5c7f271b42f1f50dcd64a2bd2660685dd1505",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d81bd0d804d7e161b7622539bc292a85f1b6ad9f5bf37c1789773a41a2875279"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/ESP32-BLE-Keyboard/BleKeyboard.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 32488,
+   "git_blob_sha": "e9d8c97cde833248b3a2f7fad0b9ab3a998ce154",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f55e20a6c332976ad27142a8e2e1e290fa6823b877de62637951ea323064d49b"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/ESP32-BLE-Keyboard/BleKeyboard.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 7494,
+   "git_blob_sha": "f67785b3f983acb721fb5d8d8096c256cafccf0a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b5c2b9f129aa8bae568ee57a935db22728c636390aca66edae4dcec91bfc008f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/ESP32-BLE-Keyboard/README.md",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5950,
+   "git_blob_sha": "eac0d4ef73768729fc4a5f8fd6ca23713ae88d0e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "faab0ba8311c9032f9d099d6b2b545e8c0f47e94e59ed7b24092aa8914fb69ae"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/ESP32-BLE-Keyboard/examples/SendKeyStrokes/SendKeyStrokes.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1077,
+   "git_blob_sha": "03d1e70a820a557356e630f5443c36af89088754",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b7b71feb5f06921987dc916706ec8cf0fac4e9b082d053b735f7cba25cb0adec"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/ESP32-BLE-Keyboard/keywords.txt",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 535,
+   "git_blob_sha": "0aa35b700bd972ebc94d59507442f91a50bc8f59",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "796e1dbc3e954b2e0f29a597dd8398b5249da3d13aa04f66de39ec16a02a34ff"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/ESP32-BLE-Keyboard/library.properties",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 265,
+   "git_blob_sha": "263a10fc9bdcb7dc2fad732fa060fc46f3a8d83a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "104c88357b2b5c7994bd83dc09519536a2f67745c77c403b296c1af0823e6c00"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/LICENSE",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 35142,
+   "git_blob_sha": "733c072369ca77331f392c40da7404c85c36542c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d62f065830aa3739cc031156b9690805c7b2e811b4a178c8b4acd8725d561c94"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/README.md",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 532,
+   "git_blob_sha": "1f6e87690c9605edc46a95c2fecc8003fbdb5dfb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "75ab85fa84c8169a671a98749d917b60135686f2859e30a2183e7712627b7bce"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/examples/CustomKeypad/CustomKeypad.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 894,
+   "git_blob_sha": "659c1862aede8f9aebc3d9aaba074e048c023f0e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f989d29bdf2d6c98c0e680f82cb2888e20cff67c18cebca53afc69ce82fc57a7"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/examples/DynamicKeypad/DynamicKeypad.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 9231,
+   "git_blob_sha": "530b523b235461fd0d60348812a0f835f74f04b9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b475bdd1fcd31088b8723ac7da0a930994c8b7e03da7b7339a38ae789f23cfd"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/examples/EventKeypad/EventKeypad.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1942,
+   "git_blob_sha": "4c8d27e82ceed19b393013cd4831244a1d106f31",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "06f15322774e1a2a2b88cb5be2be333dbc72ea8b43de6c1aeadebe75f48cfb32"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/examples/HelloKeypad/HelloKeypad.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 748,
+   "git_blob_sha": "261f044ea4727515249ce3d3c769dea5ebe542eb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2726e1104b8dee8ba55820462f05adfbd4843f99032bdc2af3a49ce31e83a2c8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/examples/HelloKeypad3/HelloKeypad3.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1589,
+   "git_blob_sha": "5605b72e71e76ebc26fcb467f68755ab232071ef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0ee4f4337f2172483e15b1475a7bca9cc92bafd4f850200049263b67d114c9a"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/examples/MultiKey/MultiKey.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2104,
+   "git_blob_sha": "850dc1adfcd5eb9f2db8f2d2d4af1db26d115275",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f3d89fcf58ebf9c87ef285433f895ba9c19fbc053e5d683cb203bfdf0dbc5347"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/examples/loopCounter/loopCounter.ino",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1331,
+   "git_blob_sha": "b0470e7201ec11a614a64117088f4b7e9c164e12",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e57d44ae6df1b180585019ba819a7c7effb53842b2b4c5cebd19b19c237dff2e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/keywords.txt",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 733,
+   "git_blob_sha": "e40094092ef35ca2e7afc65c62263e82cfc47738",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f850c55ca9a4b8209eb344cd2fc707f2a3e1bab6130368712e690e45ba083e7"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/library.properties",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 537,
+   "git_blob_sha": "5a9d012a7dac58ee79ef08a36c1a80b20845c3cc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90e47ffe33fa8f8d024a40ceb1b38c818e6e0f33d8f8ccf000d88af68556c347"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/src/Key.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1488,
+   "git_blob_sha": "4c9718d799af5923ce91fb70b45cb0b1454738ac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1bb3ee93e3fdf5a6ea4346127d78112f918a73d494b5b64775ab0c7c1e68f986"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/src/Key.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1560,
+   "git_blob_sha": "0977fa04689c1764ae57a8a6ce237a2ca332edb6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2431d8e470be381534dd6bd52b02156912d6f89933081c65126f57c240612e11"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/src/Keypad.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 9964,
+   "git_blob_sha": "c4d8cfc3e0530b2ae53f41d923526f013f2a9753",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c0b8e3b7e251cb1ddd9e364a8adcd784a62ff1b8ae1e66c0fd40e4dd76b7430b"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lib/Keypad/src/Keypad.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5612,
+   "git_blob_sha": "06481146b13e8b903f9333fee5922e9cc355648b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c841785f3c5ef422a9b8826c44ed921a46780e2103d9b4742123e6897c8f9f23"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lvgl_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2269,
+   "git_blob_sha": "7a9999ee1122684149f9480b946ed11dc48a5a63",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "098bb6764b1efdb948c069cd5b47be02dff32efb7ee79f1a48e81001ef8621eb"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/lvgl_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 36,
+   "git_blob_sha": "54ba69a1f0965acaa6f03f5b163f1e2b7d16322c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f953dfc274364ce60be136d6ddfab6772237d150fa3d19a79ff20e8919fb4080"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/mqtt_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8529,
+   "git_blob_sha": "4ccb46df5a8b74a0d90523cfe80fd77fcd3d089e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d16c1a5c82d0ed57078fc882793b97047c7f444ae35cda6306566e904c7b96e4"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/mqtt_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 568,
+   "git_blob_sha": "c1dea2707811a6d16b8bbd904d9f47ef1dc92f20",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4526b6fbcc10d4abfbe864f4ef3f8b281884584df535852a2dd52cf10926e141"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/preferencesStorage_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 3229,
+   "git_blob_sha": "3b94a0f35b5f133e70e6d11be95664f6a4ef3cc9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ed9878fcf3de68706f0b6d1a334b7b602764d3e79565b351e979ac8fc67cdea2"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/preferencesStorage_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 454,
+   "git_blob_sha": "e223648a2689a3fc41ad62b7dc3a2a62559ffbef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5f2c73daa56c7a9902577260313ec274748b7853e06cbb12429428bbff625cca"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/sd_card_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 641,
+   "git_blob_sha": "d1285c8f7db6e0061cec0aa0a76e93392d4e9762",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8b40b8d360be00edd8f72d9bcd3b96de6669fdc86ba891a41fc7bfb04ff93086"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/sd_card_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 209,
+   "git_blob_sha": "20a16383df740b76f6f1efcf3aa16425e22a9a6e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f575a0aac62d9e69c989f05319d9d7922c4f6d110949c1f5c41d26c12219814"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/sleep_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 9709,
+   "git_blob_sha": "ec1a31f8b9da84a3b82bb861516b12b4ffccbbe2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "603eb497e73790eed8a1a4f40aecbe93bb4f5b0dcfd36777444dacd92a7a52a1"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/sleep_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 774,
+   "git_blob_sha": "96ad89dd16acd9d4044ff59c16a6df5905442355",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "86e38bf70eb89681cd3b77a5cf4c2ae4a8f35e2554146d0f749257195eab46f8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/tft_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2109,
+   "git_blob_sha": "c5cf67a3dfe7dba129e64e8b8c32cf83bb81a1af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "098773b31d9f5645413ba29cb724e32830a5378129f96c698faf5819f5d62bd5"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/tft_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 183,
+   "git_blob_sha": "76d578f8f6ac11ff496bf6f31aa9bfa139719012",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4fdb17453bff3713299074ea6d33a566a3ccd6061c136ffb766808f25ae5e787"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/user_led_hal_esp32.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 326,
+   "git_blob_sha": "956dd7dcf0a0d3e67487c894e2f2f4040c5138a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8b9ebd1c55b0efcec1ea52e206d1c90a39f56ac58c4765d9c69d86eceba3996f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/ESP32/user_led_hal_esp32.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 74,
+   "git_blob_sha": "5a41e793301a5336131f3bfc12abc514cadb2df9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "113df3585ad77b3368eca37692797a783f11ec7072be1657908c22821df3d7d8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/hardwareLayer.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 201,
+   "git_blob_sha": "5eb835bb9cdc199b1dca6ffa234b5cedf47a359f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ee597c81f6ae684bc7702606e72fcca9c38e7171d0ac3ae6ee0401811e0ba68f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/battery_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 225,
+   "git_blob_sha": "e98c15eb74db7296cf450c831cd7688d29909242",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "33a1b5d6fb04dd92432014b2ebace8aa72bc696489d1c29b84f1e5a28e58f24c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/battery_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 145,
+   "git_blob_sha": "2bfcc4ba1a6051bc6ce7f252dbdfa5060350dbd0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a7eb06245f2915c7d9ee4df26cf9580042b342b0d85ef9d305372e76ca2b62d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/hardware_general_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 44,
+   "git_blob_sha": "06dd352765af0be1ae5e7b826e8f5df21a096a49",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e9ccdc91df4dd28a876dfd1cd38a6254349259f55d29fc965f4933f31bb8182c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/hardware_general_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 52,
+   "git_blob_sha": "8f7f61920c2460c0198c73614405dc18df87ebf8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d66872df46ae0ffcbc325a61985afba849874791a79e6429c05a368269d07958"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/heapUsage_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1558,
+   "git_blob_sha": "6a5bad86946a9e057e70b2a812b97684c63da3bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b379d961a9b0eab99092233e3edd690ecc3a00349e77a38ca1131a014e16e452"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/heapUsage_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 145,
+   "git_blob_sha": "d290c699d8866bda367f68da8cecee2c169f98ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7fb8d317609aecb8e01810602d69adbe799cf1b0d1eab47db0baad51ca0b60f8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/include_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 794,
+   "git_blob_sha": "277a5335cc5e9fda81e128ad0f95ffb38c5fc25e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "80205896b7a43ce11180128c73e3f763dc762223bb5e800e1a25e81ae74f8794"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/infrared_receiver_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 498,
+   "git_blob_sha": "50cd1bcabbe88270e269a56aae2ec1383f64c9d8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f3716e9398392bdbcbaabe844fd6b14a0d5dd93a2e51dcb1854cc079949e7373"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/infrared_receiver_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 397,
+   "git_blob_sha": "5ebde4d83c80c5f0bf832cd99875cb93fac42f00",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4c172c4f6f48ebe4cfb6f309f726fb2e6af1aeba9f755bc567f07979a9280065"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/infrared_sender_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 183,
+   "git_blob_sha": "3e0885347c669f2b7276bb95da74429c5d17f883",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "698af3556b73ebc1a9a91ea17f080b94fa8881250a8bfad5cfe5e6a8101ac81a"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/infrared_sender_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 202,
+   "git_blob_sha": "ae0003700d2df58d6aa70d4241734b26ebfc2a85",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b68e44d8338f32e9ff4eaaaf203a4e21529b18cb4e46a3f13a5f411348579075"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keyboard_ble_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1776,
+   "git_blob_sha": "d76174a9eedb1b7be9e4cc8ab2e37d6ad30f1bb2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89bffb68e60a3e090affb22332aed26b429f052441f5a78cd6a057273fd8aa2e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keyboard_ble_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1971,
+   "git_blob_sha": "1e6617b1be30442ca2fbcbfa64e67ddc48f7be77",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bc83500575b718a1634477d24742fc30b5bcb67ac9f5a73388bd6949f4c67f07"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_gui/buttons.map.json",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 13290,
+   "git_blob_sha": "3c95f4e68e7209408810fa1eb83661ca54e2cf4b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7991860789bf8fca6f6d2dfe88aca2942f5c00fc61fa3183d45a4d450847b5b1"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_gui/buttons.png",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 90459,
+   "git_blob_sha": "e704471173eca8b107e4493d44fbc98e28df12ff",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "01795e74be7a3608c8acc577158926eed2801a68b9a46c592416986e9c3be99e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_gui/key_map.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1078,
+   "git_blob_sha": "27c778a6a41875ec553202440726d4b5889c32b1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "25c5133a799cac426ff620e92d51e071cacc3eefac1f188e0af25ff951eb9a92"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_gui/key_map.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 151,
+   "git_blob_sha": "c753c53b9b9ff9de4c0608a852fe199c1ce74990",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "99ff233e920551c4121a6426bb612d7df475cfcdc002a80f48665e163a16f448"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_gui/keypad_gui.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4465,
+   "git_blob_sha": "97cfbd3db43bc36d8d38abb532dc8cbdd382cdaf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b2c6c0e04f11fc41b645d5d9b215da0d3e665172ccfa37c771f5a3b5120681c9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_gui/keypad_gui.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 346,
+   "git_blob_sha": "d505fc54ce9edcb65f289a342257a5880cda63b3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f12e6f82691517cc59dcdf1d215707dc1f41b7345079053114c8c6a9aa7752fc"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_keys_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1645,
+   "git_blob_sha": "81e7a542aa2ebf2bdf6758346fa5312dbc9bf562",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c47a0ce55b92362f21b5d627c6bd7dc74d0e9272d0d1b2a09d3c2a1fc2fbf7b9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/keypad_keys_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 103,
+   "git_blob_sha": "2938e2832a270f4cdd15dbdc104711be28776c86",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "337aa853f1880c9f83ce24f4a59252f37de945c6f10a29174e824dfff1a93a21"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/MQTT-C/LICENSE",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1068,
+   "git_blob_sha": "0bbb845571c70cf4b0acd545d232bf24b8ecef31",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cbe37055767cf19abcbaaa22e430b5822ccce442b59498f44a8bf07818b5d798"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/MQTT-C/README.md",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5652,
+   "git_blob_sha": "1367d25c16daa9bb1df6157912cdbf95a362f2d1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8062e8b6c665bdd92502b418e22250e99aaec7266d08476b3eb5b997007f7469"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/MQTT-C/include/mqtt.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 59982,
+   "git_blob_sha": "8695ab8895b7be7befc43c55ff4b181c56f80c56",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "57592513ac58088b6858e21b95c46438e54eb5df102aee20813bb5d4204fec23"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/MQTT-C/include/mqtt_pal.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 7441,
+   "git_blob_sha": "e73a3d82692d2aa98f960f70a529c4f84812160e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "44525d792fcbe4d9ccc5523bf9b3a121c04425c3bbf4039a26f6c5066e8c14a1"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/MQTT-C/include/posix_sockets.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2847,
+   "git_blob_sha": "327f742a80cf908d7d9e9a2cc528426c7dbb0b81",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5214ea1c8af3260c4c8a6a107732ab3d9ac4800717858518300956c52f431465"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/MQTT-C/src/mqtt.c",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 61310,
+   "git_blob_sha": "d914c1a3efde5237c3c9e89c48d82c1615b44f74",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c7db2293ebefa00ebc0e128b57f12df0d8495922d6f28dba1f16737499763566"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/MQTT-C/src/mqtt_pal.c",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 12935,
+   "git_blob_sha": "27e8149d50174415059c25ee8fc4df87108084fd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7783619de50603acb3d88f26cf3256f2733e9f280f27a45dff930149c4436a43"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lib/json/json.hpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 919975,
+   "git_blob_sha": "8b72ea6539f40e4e3f7762d17e30c67f2a8308ed",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lvgl_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4420,
+   "git_blob_sha": "ff4f2cc39acba89c159448970ec4f1346f76a8e8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a1138ee212c93e3b33cc375b5353867fc6f961ee4dbec83a6226fc3c314e430f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/lvgl_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 36,
+   "git_blob_sha": "54ba69a1f0965acaa6f03f5b163f1e2b7d16322c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f953dfc274364ce60be136d6ddfab6772237d150fa3d19a79ff20e8919fb4080"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/mqtt_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8113,
+   "git_blob_sha": "5a59d04290ff7a6941a9b18d5aead3a906458a29",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d002b1cd1ac0b69e5e97665818ef3acf8ea44013fff41571b24cf8b423b5795c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/mqtt_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 568,
+   "git_blob_sha": "c1dea2707811a6d16b8bbd904d9f47ef1dc92f20",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4526b6fbcc10d4abfbe864f4ef3f8b281884584df535852a2dd52cf10926e141"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/preferencesStorage_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1753,
+   "git_blob_sha": "7b4a73f1b97bc0338579767804513d80223ec62c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c3529fff921029174915f203f12d5de83b9cba9033b5886250458164f3af3964"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/preferencesStorage_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 454,
+   "git_blob_sha": "e223648a2689a3fc41ad62b7dc3a2a62559ffbef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5f2c73daa56c7a9902577260313ec274748b7853e06cbb12429428bbff625cca"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/sd_card_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 66,
+   "git_blob_sha": "7acf89afc64a3df7938c8f8fb784107311c2db3a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a121def881dca538dd0997edae85665dde860584a3e432b38e8569f2870d060c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/sd_card_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 38,
+   "git_blob_sha": "8000150ce8969eb507f419324755f3fa7df73f1d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4140fa3f05213a91a3e1c3f070357e4e6c05119d39a38d63fec196c6e738e244"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/sleep_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 999,
+   "git_blob_sha": "01bc4a858a602d9fce5e7df164bb7b670ff3d51e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "99001ae99c3755d2dc01ebe19e47345d0a23b106f9572f56037a35b55a8d4160"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/sleep_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 392,
+   "git_blob_sha": "64353a544bd29bf28ca058182e4d5be1d25bf46e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5111a70dddbf124016e4e8c8a05642793421136e4222cdc8e5187e970638f8b6"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/tft_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 436,
+   "git_blob_sha": "4e6e2a57c6e783da8d216e59dc26381dd0aa7d7f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e0306e5544e3619df50ba575599738c37bdaa10c5e41c4c9f4dc63e361c58135"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/tft_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 160,
+   "git_blob_sha": "380d2c5093d4bb0c5f7df761758c5305227bdaa0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6192dfd4e492deac1e73e201457c817b51ab1c536e249e218752d5371fd4471d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/user_led_hal_windows_linux.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 66,
+   "git_blob_sha": "083bdef330919a8423ff346db81aff9a5fabfbef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c0f1e233725b24582cd277507a4da2b4a597cfca51b4eb2deac5e96c76923839"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/hardware/windows_linux/user_led_hal_windows_linux.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 74,
+   "git_blob_sha": "5a41e793301a5336131f3bfc12abc514cadb2df9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "113df3585ad77b3368eca37692797a783f11ec7072be1657908c22821df3d7d8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/images/OMOTE_assembled.jpg",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 306003,
+   "git_blob_sha": "b32884cad51bf510a0688b946ae0f052d17b4b09",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b47850322ddf5463a0f4633bf122a4005903f8d93c2eeaa3520a252c092464df"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/images/OMOTE_parts.jpg",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 476009,
+   "git_blob_sha": "490d0fd20802a23ccb99ef24b383ce7c4ed8c49e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1eb68fc118574e8668e1e294cd80af48a98dba40d71fcbee456824dea0dbc711"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/noota_16MB_custom.csv",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 260,
+   "git_blob_sha": "77f9d59741e25cb35caffc8734648673d756b7a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "78a9e1ff821bb598762bc19c710a871c246bae52b4cdd999461f13b0fa5a516f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/platformio.ini",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 10547,
+   "git_blob_sha": "bce72cda0b770a12ad1fe0c9aae415565e5e6ac3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dd25f8dc11f3ff3efb2679c6a25443ac180ac867795a8c496de3ff2358c9fda0"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/commandHandler.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 13497,
+   "git_blob_sha": "5deb16047b57cfa018a86139da31de7fabe496f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "988759a8aac349a68ea7e888632df7e7e90e0ed08a5bb24259830750df540394"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/commandHandler.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4784,
+   "git_blob_sha": "debd67dc11ec9544c6319ff17ea2e369b3558e8c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0000ca5cd3ddeae896a37bdcf7e53a18707739d7c2ecbf0320730e7bbfdcc14"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiBase.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 17375,
+   "git_blob_sha": "3d58e81b5e1c4a42b94df2bff18aa4b63673f0c9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4fb61d310a23a41a006b835af06962ccbf5361811feaa442ac3647a8ac8818bc"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiBase.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1571,
+   "git_blob_sha": "ffaade28d5ed03f6f95e7112ca1a1bd6c0995ecb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "550d9ec4069cbee7dbca8ec3b13c7b43c43a728bf0b1c0611298d0cf80d0d1c9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiBase_assets.c",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1287,
+   "git_blob_sha": "0a57cbf3e2d1b46a31c47b572b97ab0352ed838d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "541726f3f527ad0c83b950a978a73991dc8b8440d10721fcc4a58b65ae5231aa"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiMemoryOptimizer.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 33411,
+   "git_blob_sha": "16ae5dc6a911ee83354cbf78c8f93bf9884c847c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ec5ef16dd16545b7a767c5850194a10012b6a953cf202c19aa1cbd9deb8e963"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiMemoryOptimizer.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1557,
+   "git_blob_sha": "f163c5466028b9e139bee3467ba283d05e5390a0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e8fd0d7244ae5131ff006ac642fa11cf826fbb667237cd1bfd0a8941aae3921e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiRegistry.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2772,
+   "git_blob_sha": "51b06db860841d7b5457ae24253d819288afbb1c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5c7e5602f1b1e85568262f74bd56f29cf8d8d401602c17dd83d39534eda34b01"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiRegistry.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2123,
+   "git_blob_sha": "c9a8448f9b48925d8e20354357752b2ee2379e36",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bf6ecc07d8603a24ac2f882e71630a4e753c64a96bd5a9c2da494b2e3c89a10c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiStatusUpdate.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4026,
+   "git_blob_sha": "c104c220014cc61a97509ebd4b7cfc3be2e1adce",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f5ffa50f04a7ee0800a75b02f06beb4c48a77eb59fee9398a71b8a02a6caa457"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/gui/guiStatusUpdate.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 59,
+   "git_blob_sha": "b7679b02c7b0c28f5d3f7d5d7681acfcf371c854",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fd0ea88d4640c9dc2b10945493f43076faa031b2cdc305f33690f6bcc9f13b54"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/hardware/IRremoteProtocols.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 245,
+   "git_blob_sha": "6ba5422ef91bba9cb75041bfc6ffe0c47c499df6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f1511d3e617c8df4a643e7c58045e8794e265316f2dd65a3db981711286653e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/hardware/IRremoteProtocols.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 18131,
+   "git_blob_sha": "a75eb12c599e1435de5b7c8a58777931308e96e0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ee02d6baa5b28046246b68412f4f0e38c50ef4916b7b6d335074a37fc91a4c1f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/hardware/arduinoLayer.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1666,
+   "git_blob_sha": "edf74294da7485455ca383592e40ee176e9a3d33",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a153cf3849ef269dbcd12a18440a33cd66f7a87c8eb932295a7ca01b87d13517"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/hardware/arduinoLayer.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 958,
+   "git_blob_sha": "a4e654a46d3652291f688f57ecf6eadc80a03a1c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7d5fe76fe375103f9d36001347f1a8761ce40c4c410948192d3b8cc30b7fed08"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/hardware/hardwarePresenter.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 9461,
+   "git_blob_sha": "8b11a9f63f233b9ab7939372c678fa47f4803e3e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f6f6c53a6a183f8bf137923fbe3050f262f0a7cbb9c9f608f2c4148fd01c076d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/hardware/hardwarePresenter.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5602,
+   "git_blob_sha": "e8325bd830e29972aa499a9d23ce3893cd81ffac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5700470d836475a4f00b76284b1d458d17573855eda9b467a357796cfb77e15d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/keys.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8024,
+   "git_blob_sha": "2f678db5e0a94c9e8f21c6c6374d08ee00fce137",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b3487de96384c8f6624333dd3bba30d260fdfc5765c5f62060c6d1100faa7f0c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/keys.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1028,
+   "git_blob_sha": "f2004f57c100e7432556d7881917952af4b7e013",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4d17f66bbabed0fc5182ed6e54cef7cc3af76d0dc411cfc73177be8641140222"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/memoryUsage.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5465,
+   "git_blob_sha": "8f02da42e640ed783eff2484be139267b07bbdc2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "93773f6bbcdd3c37699f207ac63c79f17753bcfd33f2ae14c4a07456cd50f370"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/memoryUsage.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 378,
+   "git_blob_sha": "ad9b7a9d3b28c80b67db1f4b89afd75b453bc693",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6c74a63f9a7e27f33d20c0dd175e221c1a3276837ae3f129880ab54a555022d6"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/omote_log.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1871,
+   "git_blob_sha": "9c57d5d98ecfb5470a031ff6e67c5c61f22fa628",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "042096bf00ea2fe4663a9845efdc732ea279f266f3625bff388abf9da0639e54"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/scenes/sceneHandler.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 7456,
+   "git_blob_sha": "49ac5434248a14020ae3aa49d28f8572f2a56ebf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8a25e7bf21c2667b6bcf64c3d2e70fe415cf5f96d5cbea3f03fc3ed84900459e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/scenes/sceneHandler.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 303,
+   "git_blob_sha": "5aba73dbfecca20bac3996db2cccefd1f28134e9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9c53861c621ece5e0e7cdfa7ac792fe4f9f0e287cd7dfc1e792e4b10520be913"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/scenes/sceneRegistry.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 10166,
+   "git_blob_sha": "2ce98fa85647cea66688114d90f417f76c2ca2fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a14c8f0875ecfbc551e617ddcf8db4626d131926df768d0507b7b53937a6ec93"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/applicationInternal/scenes/sceneRegistry.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2539,
+   "git_blob_sha": "8ff50c4079d8426d111510d2ea7f056b12602d44",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c2dfaba31d7262ede2f925f72907281b2bc7f6c32c617132994d063dab6a8393"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/AVreceiver/device_yamahaAmp/device_yamahaAmp.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8352,
+   "git_blob_sha": "e34dcfb41e0506faf4ce42e5d79f1560e48b0070",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "15a257d54258f0a235c0f9b65c8ea3f51eba0ae388ef2ace66b81ac727cb7437"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/AVreceiver/device_yamahaAmp/device_yamahaAmp.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1287,
+   "git_blob_sha": "baaed0c584dcc36c4e2b425883faad2a9a25218d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "580be10567cabeb6fe1f98a1dbb8fd1ee2a14b367b4b7a2ed164d5ac0f5375d7"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/AVreceiver/device_yamahaAmp/gui_yamahaAmp.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1563,
+   "git_blob_sha": "0d357626619969843dcf551e029cbdc53fc6a77f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c3eac1fcbc515ea3ecbb830cb82973a8f2e67035f6c816f73be3fbac3bf494c4"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/AVreceiver/device_yamahaAmp/gui_yamahaAmp.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 102,
+   "git_blob_sha": "776653c390a6ec0f7f9348aa7aa458dc2d4e1269",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8d2645592bf30bc4095d7a724170c5ba2bdd7ae21870d983da2788ae9728aab3"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/TV/device_samsungTV/device_samsungTV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 13248,
+   "git_blob_sha": "5278313543012451da02d5b5cd9102ebba52c0df",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8dd45a59254333de1966277c863c705e8dd9a823dd20bd39482a3348be0695c0"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/TV/device_samsungTV/device_samsungTV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2087,
+   "git_blob_sha": "39baeb9f92a2e51a49e6e35b90c95285037a0c4f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2d6c672c8c7cac49870cd3244ae7ba5ae79e413353728dcb22f29fd915145d68"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/keyboard/device_keyboard_ble/device_keyboard_ble.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 10487,
+   "git_blob_sha": "ce4b1116698fb95c9d50af317e627f9f48012154",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e97b518645565d7ee98645ff4a721cff5f5bca3162c7a9b24ad24ca0a953237"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/keyboard/device_keyboard_ble/device_keyboard_ble.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1501,
+   "git_blob_sha": "ef3511a89e2dd7de84da159bcfe4e42ab3615894",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "06d21abba48f3b1380843495342d237e6ec835af1ce041e12c5897627ff15497"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/keyboard/device_keyboard_mqtt/device_keyboard_mqtt.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4315,
+   "git_blob_sha": "4e50a9b03f252e2cfbef83383f577a00b2bca9c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fc559a6c351ae906fbbcd58f099796dad8c0fd832cd1f38e58c76128a3aa2ec9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/keyboard/device_keyboard_mqtt/device_keyboard_mqtt.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1399,
+   "git_blob_sha": "70c6a1a7377e7321934b7d97322a0c473a5474dd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "57d1da29aa7a4b2b1aee231fe83957f8297b0643be23474b13a8692d4e982800"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/mediaPlayer/device_appleTV/device_appleTV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 3086,
+   "git_blob_sha": "b1d68ddea3fdc7fc1e04e464afb820e36e99e02e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "472563eac8df9bc91340dae89f11b1df2fc6eed5eb1268cf127c489d5c0099d7"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/mediaPlayer/device_appleTV/device_appleTV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 537,
+   "git_blob_sha": "58a3a71117723869163c94dde0015b28528bb73d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fcd43f9d126586bc15b518422eb24f1469d6aa10b8b091425187295cc73a7d80"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/mediaPlayer/device_appleTV/gui_appleTV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2760,
+   "git_blob_sha": "19a3e7dc0e4b3433d50a301081ab8d7ecc838d93",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c0402fb4a386cb83ffcce1946eeb1c840e8205664e6f20588caa2571410433a7"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/mediaPlayer/device_appleTV/gui_appleTV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 115,
+   "git_blob_sha": "3eaa3c9222cad34340417b35814d49a3618e1e13",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4d478dd106405402f91397450ecd3a115383e3fc8bacf01481b2d45c89ae04bd"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/mediaPlayer/device_appleTV/gui_appleTV_assets.c",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 52448,
+   "git_blob_sha": "6f76c16063070f9e7c449801dfbdbbeba7f26eb0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e926986b2b27c28036a466a89ba0f0b70160084f0a0d2699df895ed62a237c99"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/misc/device_smarthome/device_smarthome.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1134,
+   "git_blob_sha": "2ff6a5a808892cf35fcd46f82ee2ee673909b559",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "497d9d6df8fef8091aab6a48a2bbb5a0f9adbb6ff3ca690ec66b94ca647ccd49"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/misc/device_smarthome/device_smarthome.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 239,
+   "git_blob_sha": "88a4e162c9117a3840a076760ab9f6805f11bc79",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a4d15d69b2b9a69f2117e5465992c1909864daa9353bb08680492569e266a48"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/misc/device_smarthome/gui_smarthome.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 7904,
+   "git_blob_sha": "f736070b16f962287638290ebe392a7c34ec9952",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "799cbd02bfd815b8a4de699a13bbb41db03cf1681edefbd1ee1f1a525316d580"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/misc/device_smarthome/gui_smarthome.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 161,
+   "git_blob_sha": "3c1a58c8a7485ef6196cae5848b55ee16580c009",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f400b2c84d1b7f0ef262d38e960a42749675c0e899c6ca76746dc3590d370ed9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/misc/device_smarthome/gui_smarthome_assets.c",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1985,
+   "git_blob_sha": "b671b8b602ae8e77b1d5ef06634d910b8fa9fac5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "60ec98192eb8092aaca76c6024340c7041045c0bf5bc661de9d9a51d82b6e3f2"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/misc/device_specialCommands.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 678,
+   "git_blob_sha": "b3cb600966e66d56817ff40632df20000ef3823a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0c8bc1b6d058ef5bdfe11df36378d874aec526eea7d98e37f51ad18ffc236669"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices/misc/device_specialCommands.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 168,
+   "git_blob_sha": "9c5e8a6ac94de098dfd3a6d515dfd0ec90d6ea58",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8c4a39f40ed6818db483a125501749a945bcf29caeb8f81b0fa19a883a5a884"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/AVreceiver/device_boseAmp/device_boseAmp.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5380,
+   "git_blob_sha": "50a7215e724a082443b4442bb0f05505c9cd8c90",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "83a496acb739584293f7cb39db597d0073b2ca9d28a2bb416998bb87ca030bb5"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/AVreceiver/device_boseAmp/device_boseAmp.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 898,
+   "git_blob_sha": "18073e37f824740dc081c47b25ae8a659e725ac6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0793ebf435211f5fe259a8f0246f0b7f71ff5ecabbf40fc4e1890fe3770712b1"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/AVreceiver/device_denonAvr/device_denonAvr.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 10148,
+   "git_blob_sha": "d33de90264dd052f7b68cefc4d7e176828063e70",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "767fe440ffea1352b6fbbd87c6e72969f3a4dd585c3ee9f6a16e5cf83bcf1d53"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/AVreceiver/device_denonAvr/device_denonAvr.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1687,
+   "git_blob_sha": "cfc5490c5399c127ab35fab538ff24abcffb96d6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ec89925d91d6ff232564d5f9dcf286eef3dbe5648cfb419cfad580d73dd8aee5"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/AVreceiver/device_lgsoundbar/device_lgsoundbar.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5019,
+   "git_blob_sha": "93ca1ee660b9a479f791bb79c5a3cf617c96f1f3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ab31289503fb4759c1ee341d9554c77420438bc45b0c8ce74f22790b551d3872"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/AVreceiver/device_lgsoundbar/device_lgsoundbar.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1184,
+   "git_blob_sha": "8e25622256ab6b487f5080a9e64ca8ab337d3928",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5d4bf4821bf312e472732088bd4f861d6b42e16d8b09db2ea5711809ac406e52"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/README",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 578,
+   "git_blob_sha": "cb92c1c0b8ec87d59ffcbcc0d3155a3f5ee0eb00",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "63832ce7195cbe2d0d0dd4be2caef3c855552254ff353294c54ed0be46b6637a"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/TV/device_lgTV/device_lgTV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8038,
+   "git_blob_sha": "84037b751312e49c72dcd514fea1a82d8599ad82",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e2bba6e251796d76dbc3f32a6166993bee18497ae686a2a716a0bfdcc6dd026"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/TV/device_lgTV/device_lgTV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1826,
+   "git_blob_sha": "40a780a13f9bef751d4f99c44dc139235b7b32cc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "28e80f449efb79c1f9a185d4be233ec036071b5900ec8029976fcefbe26593bf"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/TV/device_sonyTV/device_sonyTV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 11967,
+   "git_blob_sha": "64e8296c1cafb5bc637297f1af01d2c819da2018",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7612b6f7281cb8fb64184d91ebff231d1722861d1ac97d7983147daf6f39aa7d"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/TV/device_sonyTV/device_sonyTV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2006,
+   "git_blob_sha": "2c325baec1c92d7a2060d832873ecb5ce604a156",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e761ab1f12b1d00a2b9939539be37df6793b36cc3007fdb049e98983e06da28"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/mediaPlayer/device_lgbluray/device_lgbluray.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5215,
+   "git_blob_sha": "ebf2726b910a413b1ee0fe023b5b0928045703a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "599ba26a7330e7622f86d4e4652b180741437fcabc14fa8e52a5d8510b23c168"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/mediaPlayer/device_lgbluray/device_lgbluray.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1134,
+   "git_blob_sha": "6620abebe31d6dfc9fef149bdba0749a2fc6c26d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "08c9600c146a839f6651141050a849c3ab6d851d86eb8ca106ff3ab22afc437c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/mediaPlayer/device_samsungbluray/device_samsungbluray.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 6712,
+   "git_blob_sha": "40a6ef0d8fa453729b9e0ab2908e51eadd90869f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "be899a9f41166a318991c32bbc59096109e4e1a7b4dd8815fbf0649e15d8d9bc"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/mediaPlayer/device_samsungbluray/device_samsungbluray.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1576,
+   "git_blob_sha": "3af68b50c1ab052b6fa926cc86227b485003fadb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8781b7caaab72b81dcab33d15909e1e81d303d549c3f37edfbd203c5c1d1d2b0"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/mediaPlayer/device_shield/device_shield.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 2335,
+   "git_blob_sha": "70e7e9b04fe5105d6680018a96e0108c2c55826c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "712654c428265b79a4ba825ceed551cae01a68799b064f01f5ff58dab7b7f89f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/mediaPlayer/device_shield/device_shield.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 435,
+   "git_blob_sha": "79e2958c03690fc82a4d86d2dfdb48f4bfd8e6de",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c5b33d0539a86e82c2772942962a384e5fbf9ef7477f8bd115b763109ba8e831"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/misc/device_airconditioner/device_airconditioner.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8887,
+   "git_blob_sha": "58b1306f238935b46b640fc90e13a6c8e1e27d56",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f85884476d427c81793d05e9f1139e658d9a7d636ff4e5f6866738448af7ecb9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/misc/device_airconditioner/device_airconditioner.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1337,
+   "git_blob_sha": "7069230e7eca9363ed37ce514223b2b2c54e1ec7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "586bb229585dc48cadd3e5108781f7864e296ba6d8ea97d516c40038a0aeebc9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/misc/device_airconditioner/gui_airconditioner.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 10398,
+   "git_blob_sha": "347cab458b7c6cdff3985c285a472a5b7936c1e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8b83c0d7558883e6adc2758e93a1906811b44b415e75c131b3b01325a8a54d62"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/devices_pool/misc/device_airconditioner/gui_airconditioner.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 181,
+   "git_blob_sha": "a6f3e9125943166aff2efbf2bc48f8aea2068791",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c5c2eb376480a358440e87fc9ec7ff8a77002654ad47aa511974ee822e77f39f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_BLEpairing.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 10848,
+   "git_blob_sha": "735819a3531990d716a55a5e7d717ecb57e6ec1e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e416b61aa6911ed68aaddfe58e7db8614ee932613e323280a368226b2e39455c"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_BLEpairing.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 288,
+   "git_blob_sha": "03479669134964dc69fed3dbd8a98678f3c4d0c7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ac5eca76538eb75438c69ed3d596c4e43d7679c6fc40d7a2ed0cbdebd9d78adc"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_irReceiver.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 7040,
+   "git_blob_sha": "c8268b2e8f0093bc27656ce4b3b0e593f06b2f1f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "492a6b134ed94f9505ecfef5b62cb22b80c9d2283e7d5bed00edeb7566773c25"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_irReceiver.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 396,
+   "git_blob_sha": "392430c7a0f4faf01c72c97223b86bc674c626d5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3052bca25234997f37d3a7cc9851881707dc027554c0c6cf585ea070565f305f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_numpad.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4534,
+   "git_blob_sha": "78cadc469dbd2b1a8806e69e2019863b6e4d71cd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ca9c62445e1c93532fc0bd6ef729669a2e2fba7ca888d8ee4f1f9140acc89aa4"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_numpad.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 111,
+   "git_blob_sha": "0648f120ad6b62f7ffa3c7a98c9ea113691bc6c8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3802a2a6ca795ca7dbd01fe122d56042a17bc39551b3a022169f1fb486397db9"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_sceneSelection.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 5332,
+   "git_blob_sha": "44848f2b252ac12d711e61096301b2abae8f1bdc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8803a651d23e1b30834e68c8d3f43cd82e782cfa38abe4b40059e32049de1087"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_sceneSelection.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 136,
+   "git_blob_sha": "5829d4bb5af46901676b6331cfc5bae81f42b3aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "463af2df720794d8328b5e9000235830864d67fbc1a2b418fe93e94e9d37256e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_settings.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 13376,
+   "git_blob_sha": "fd641243d3b9ff434cfcf5112332b538e9c1818e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "86bfbdcd72c6c7783ab45df73ed93e0acc238f7721c8f1461d0800f4bcead598"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_settings.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 287,
+   "git_blob_sha": "5856f3355295c55a4854331ca34e15eeeab04cdb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3907e9b0ac0283c7074c9fb539168d23f7e09405c0a234c63627991a65bd2559"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/guis/gui_settings_assets.c",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4531,
+   "git_blob_sha": "a48b5286a7feeb77861d910ced0785b7e481ac72",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "290b225f0ce273acc5a1e8ab53c4126b423cf2e8d0896ef54fefbf8896bd638a"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/main.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 8336,
+   "git_blob_sha": "1f16a0964847ec6edea14865719c3b950428b5df",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f8f4d41998c87306d51a0ff756e1e1258a1e8704da9d5f92284845776b87c710"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_TV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 3612,
+   "git_blob_sha": "fecdcde0c884433c32d643591e938c2e523629ac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5880daad2f1e9cfff04c53c56afbe965e29a1543d87ef72554bb415c4b308946"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_TV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 287,
+   "git_blob_sha": "6a62606045d34a8843bb8c58465f4a77aace288c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f17604949d48db1f68e13f4d5f317d4c31a9ed4f8294fddf98d1cc1dfbee1e36"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene__default.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 4628,
+   "git_blob_sha": "c4b69dc1757ba39620bcc4a082ee913b6a4d3097",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "612995724e4477144b85fb734d3a9a11605a7fd298ea33de24b2bdb07c59a6fd"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene__default.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1026,
+   "git_blob_sha": "00c1194c2c8a92b5220f6620c5ddfcfdb630034c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "63f58ba0a91c081fd80b974f425a6ccb3020ccdb2615fb01c16ba9510fa2b0a8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_allOff.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1981,
+   "git_blob_sha": "1091c625728a6c3848b135578afcc5266e114457",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f1e41c26b92fe467f35ed84059b36339348ddbb86a4ed9db5f4d0dcc870c56d0"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_allOff.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 307,
+   "git_blob_sha": "0b89ea01147c34d63110542c40012e9aa1bad667",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0074a78b973d142a32d987f36ba3452bc57ff4be2fb51b7fcdbdf1c977dec556"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_appleTV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1827,
+   "git_blob_sha": "686ea5e3a0880e69a5908aa4eb784c4da40f8aa5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50fe83cf40d20544f400cc18c23a0229e270aad0758dca5684f419df86a1605b"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_appleTV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 312,
+   "git_blob_sha": "3ac3a5e87402b4035461b264f407afda4280da67",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c31e21720b123222af4dfa07e905d6895800a195ecb548ffb08ffe42e50428c8"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_chromecast.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1770,
+   "git_blob_sha": "1f08038698c2f566cc178a20b788e79244de2e88",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "59c42f0b0481cfed8c9505deb73abe4d0e8a7a9e8e8bcff73cef684cae0acd38"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_chromecast.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 327,
+   "git_blob_sha": "5ce5ef7f013a79a4a612e5fa0393a283a5012379",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4a17b19960f2bed8b42a15b89b8baf10bd5572887819055dc6c5a149983f07eb"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_fireTV.cpp",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 3520,
+   "git_blob_sha": "3979688f072447ce87d095a6ebe27a7ba7732fa6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "562ccb69200e27237e901b2b1815e2f5cdab25770bf04856965589b6a85b2c7e"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/scenes/scene_fireTV.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 307,
+   "git_blob_sha": "4bb0dce74f423512a130fa047dea319616242fb0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d3ca337beaacb1f15d8ac39212c4604afa16371233a4c4e16ecfbefd0a5f441f"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/secrets.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 1273,
+   "git_blob_sha": "6aeac28790f30b343b106789fb16fef23244805b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7ceab168f47fabb6932e0235ce635bb69edbd362aead3c5c376dcac068ab69ef"
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/src/secrets_override_example.h",
+   "repo": "OMOTE-Community/OMOTE-Firmware",
+   "bytes": 399,
+   "git_blob_sha": "857b643c47bf3cb51abd3998982ae0303718debe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ff5514c5196583c307cfbf1779c9508ff14280c5fe11e0c6a4d091274bad1456"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [
+  {
+   "path": "CAD/Dock/Omote Dock.f3z",
+   "bytes": 19517307
+  },
+  {
+   "path": "CAD/OMOTE.f3z",
+   "bytes": 12096612
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/BOM.csv",
+   "bytes": 3680
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/OMOTE Rev3.pdf",
+   "bytes": 344859
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/Remote.kicad_pcb",
+   "bytes": 1933268
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/Remote.kicad_pro",
+   "bytes": 20087
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/Remote.kicad_sch",
+   "bytes": 457238
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/production/designators.csv",
+   "bytes": 944
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/production/gerber.zip",
+   "bytes": 321761
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/production/netlist.ipc",
+   "bytes": 57619
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/production/positions.csv",
+   "bytes": 3292
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/3D-models/280QV10 v5.step",
+   "bytes": 71365
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/3D-models/541325062_colored.step",
+   "bytes": 2086979
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/3D-models/82672Heimdall.stp",
+   "bytes": 139328
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/3D-models/B2B-PH-SM4-TB.STEP",
+   "bytes": 256221
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/3D-models/LIS3DHTR.step",
+   "bytes": 389175
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/3D-models/Side Mount LED v1.step",
+   "bytes": 18702
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/3D-models/Walsin RFANT5220110A2T v1.step",
+   "bytes": 18299
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/Heimdall vertical.kicad_mod",
+   "bytes": 3022
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical.kicad_mod",
+   "bytes": 4893
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/LED_5mm_Side_Mount.kicad_mod",
+   "bytes": 4682
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm_ThermalVias_MR.kicad_mod",
+   "bytes": 18834
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/RFANT5220110A2T.kicad_mod",
+   "bytes": 2667
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/TFT_2.83IN_240X320_50PIN.kicad_mod",
+   "bytes": 29005
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/USB_C_Receptacle_HRO_TYPE-C-31-M-12.kicad_mod",
+   "bytes": 5620
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/footprints/omoteLib.pretty/XDCR_LIS3DHTR.kicad_mod",
+   "bytes": 5320
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/symbols/omoteLib.bak",
+   "bytes": 29301
+  },
+  {
+   "path": "PCB/Revision 3 (deprecated)/project_libraries/symbols/omoteLib.kicad_sym",
+   "bytes": 29310
+  },
+  {
+   "path": "PCB/Revision 4 (deprecated)/BOM.csv",
+   "bytes": 2051
+  },
+  {
+   "path": "PCB/Revision 4 (deprecated)/OMOTE Rev4.pdf",
+   "bytes": 156834
+  },
+  {
+   "path": "PCB/Revision 4 (deprecated)/Omote.kicad_pcb",
+   "bytes": 1914529
+  },
+  {
+   "path": "PCB/Revision 4 (deprecated)/Omote.kicad_pro",
+   "bytes": 15578
+  },
+  {
+   "path": "PCB/Revision 4 (deprecated)/Omote.kicad_sch",
+   "bytes": 635100
+  },
+  {
+   "path": "images/GUI_sliding_demo.gif",
+   "bytes": 9249470
+  },
+  {
+   "path": "images/PCB_soldering.gif",
+   "bytes": 9475866
+  },
+  {
+   "path": "images/Simulator_Demo_old.gif",
+   "bytes": 200155
+  },
+  {
+   "path": "images/WindowsSimulator.gif",
+   "bytes": 6684895
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/.github/workflows/build-platformio-macos.yml",
+   "bytes": 1099
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/.github/workflows/build-platformio-ubuntu.yml",
+   "bytes": 1188
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/.github/workflows/build-platformio-windows.yml",
+   "bytes": 2631
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/images/GUI_sliding_demo.gif",
+   "bytes": 9249470
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/images/PCB_soldering.gif",
+   "bytes": 9475866
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/images/Simulator_Demo_old.gif",
+   "bytes": 200155
+  },
+  {
+   "path": "companion-repos/OMOTE-Firmware/images/WindowsSimulator.gif",
+   "bytes": 6684895
+  }
+ ],
+ "excluded_reason": "OMOTE-Hardware: animated demo GIFs (README media, 25 MB), Fusion 360 archives (.f3z; the STEP export OMOTE v25.step and the dock STEP files are mirrored) and the deprecated PCB revisions 3 and 4 (this build is revision 5). All remain at the pinned upstream commit; OMOTE-Firmware: CI workflow files (.github/) and demo GIFs. All remain at the pinned upstream commit"
+}
